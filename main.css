@@ -5,6 +5,7 @@
 	position: relative;
 	padding: 25px 0;
 	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+	height: 44px;
 }
 
 .header-container {
@@ -13,13 +14,18 @@
 	display: flex;
 	justify-content: center;
 }
-
+header .container-divisor {
+	position: relative;
+	width: 100%;
+	height: 26px;
+	transform: translateY(50px);
+	z-index: 4;
+}
 .nav-links {
 	display: flex;
 	list-style: none;
 	gap: 40px;
 }
-
 .nav-links li a {
 	color: #fff;
 	text-decoration: none;
@@ -31,18 +37,15 @@
 	padding: 8px 12px;
 	border-radius: 4px;
 }
-
 .nav-links li a:hover {
 	color: #000;
 	background-color: #fff;
 }
-
 main {
 	width: 100%;
 	min-height: calc(100vh - 80px);
 	display: flex;
 }
-
 .container {
 	display: flex;
 	width: 100%;
@@ -51,16 +54,14 @@ main {
 	width: 100%;
 	height: calc(100vh - 80px);
 }
-
 .image-section {
 	width: 50%;
 	position: relative;
 	background-color: #f0f0f0;
 }
-
 .content-section {
 	width: 50%;
-	padding: 50px;
+	padding: 0;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -153,11 +154,14 @@ main {
 }
 
 .sobre-nos {
-	padding-top: 30px;
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-start;
 	min-height: auto;
+}
+
+.sobre-nos > div {
+	padding-top: 30px;
 }
 
 .sobre-header {
@@ -236,114 +240,128 @@ main {
 	display: block;
 }
 .botao-foda {
-	background-color: #00ff88; 
-  color: black;
-  font-weight: bold;
-  font-family: Arial, sans-serif;
-  font-size: 16px;
-  border: 2px solid black;
-  padding: 15px 40px;
-  cursor: pointer;
-  box-shadow: 5px 5px 0px black; 
-  transition: all 0.2s ease-in-out;
-  display: flex;
-  justify-content: center; 
-  align-items: center;    
-  margin: 0;
+	background-color: #00ff88;
+	color: black;
+	font-weight: bold;
+	font-family: Arial, sans-serif;
+	font-size: 16px;
+	border: 2px solid black;
+	padding: 15px 40px;
+	cursor: pointer;
+	box-shadow: 5px 5px 0px black;
+	transition: all 0.2s ease-in-out;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	justify-self: center;
 }
 
 .botao-foda:hover {
-      background-color: #00e676; 
-      box-shadow: 2px 2px 0px black; 
-      transform: translate(3px, 3px);
+	background-color: #00e676;
+	box-shadow: 2px 2px 0px black;
+	transform: translate(3px, 3px);
+}
+.fdp {
+	background-image: url(picote.png);
+	background-size: contain;
+	/* background-color: #00e676; */
+	width: 40px;
+	z-index: 3;
+	height: calc(100% - 110px);
+	position: absolute;
+	/* right: 0; */
+	transform: translateX(-95%);
 }
 @media (max-width: 1024px) {
-  .nav-links {
-    gap: 20px;
-  }
+	.nav-links {
+		gap: 20px;
+	}
 
-  .content-section {
-    padding: 30px;
-  }
+	.content-section {
+		padding: 30px;
+	}
 
-  .texto-aquamarine-grandao {
-    font-size: 2rem;
-  }
+	.texto-aquamarine-grandao {
+		font-size: 2rem;
+	}
 
-  .sobre-descricao {
-    font-size: 1.05rem;
-  }
+	.sobre-descricao {
+		font-size: 1.05rem;
+	}
 }
 
 @media (max-width: 768px) {
-  main, .container {
-    flex-direction: column;
-    height: auto;
-  }
+	main,
+	.container {
+		flex-direction: column;
+		height: auto;
+	}
 
-  .image-section, .content-section {
-    width: 100%;
-    height: auto;
-  }
+	.image-section,
+	.content-section {
+		width: 100%;
+		height: auto;
+	}
 
-  .image-stack {
-    height: 300px; 
-  }
+	.image-stack {
+		height: 300px;
+	}
 
-  .nav-links {
-    gap: 15px;
-    font-size: 16px;
-  }
+	.nav-links {
+		gap: 15px;
+		font-size: 16px;
+	}
 
-  .content-section {
-    padding: 20px;
-    text-align: center;
-  }
+	.content-section {
+		padding: 20px;
+		text-align: center;
+	}
 
-  .content-section h1 {
-    font-size: 2rem;
-  }
+	.content-section h1 {
+		font-size: 2rem;
+	}
 
-  .time-section h3 {
-    font-size: 1.5rem;
-  }
+	.time-section h3 {
+		font-size: 1.5rem;
+	}
 
-  .botao-foda {
-    margin: 20px auto; 
-  }
+	.botao-foda {
+		margin: 20px auto;
+	}
 }
 
 @media (max-width: 480px) {
-  .nav-links {
-    flex-direction: column;
-    gap: 10px;
-    align-items: center;
-  }
+	.nav-links {
+		flex-direction: column;
+		gap: 10px;
+		align-items: center;
+	}
 
-  .texto-aquamarine-grandao {
-    font-size: 1.6rem;
-  }
+	.texto-aquamarine-grandao {
+		font-size: 1.6rem;
+	}
 
-  .sobre-descricao {
-    font-size: 1rem;
-    padding: 0 10px;
-  }
+	.sobre-descricao {
+		font-size: 1rem;
+		padding: 0 10px;
+	}
 
-  .membro {
-    width: 90px;
-  }
+	.membro {
+		width: 90px;
+	}
 
-  .retrato-redondo {
-    width: 70px;
-    height: 70px;
-  }
+	.retrato-redondo {
+		width: 70px;
+		height: 70px;
+	}
 
-  .time-section h3 {
-    font-size: 1.2rem;
-  }
+	.time-section h3 {
+		font-size: 1.2rem;
+	}
 
-  .botao-foda {
-    padding: 12px 25px;
-    font-size: 14px;
-  }
+	.botao-foda {
+		padding: 12px 25px;
+		font-size: 14px;
+	}
 }
